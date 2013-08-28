@@ -24,7 +24,7 @@ While you wait for a tutorial, please check out these example scripts.  To execu
 
 ## Downloads
 
- * Slides used during the talk at !PyCon Uno 2007 (Italian only!) - (PyCon-DS.pdf)[http://www.develer.com/~lmancini/dspython/PyCon-DS.pdf]
+ * Slides used during the talk at !PyCon Uno 2007 (Italian only!) - [PyCon-DS.pdf](http://www.develer.com/~lmancini/dspython/PyCon-DS.pdf)
  * Sources: checkout then build, following the [README](https://github.com/develersrl/dspython)
 
 ## Contact
