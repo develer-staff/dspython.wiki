@@ -8,7 +8,7 @@ More recent changes: see the [project commit log](https://github.com/develersrl/
 #### 25th February 2008
 
  * Added 3D functions support, finally (yay!);
- * Revised linker settings so software interrupts no longer corrupt the stack. Please read README.txt if you want to rebuild NDSPython yourself!
+ * Revised linker settings so software interrupts no longer corrupt the stack. Please read the [README](https://github.com/develersrl/dspython) if you want to rebuild NDSPython yourself!
 
 #### 4th November 2007
 
