@@ -28,4 +28,4 @@ More recent changes: see the [project commit log](https://github.com/develersrl/
 
 #### 10th June 2007
 
- * technology and live demo presented during a talk at [http://www.pycon.it/ PyCon Uno].
+ * technology and live demo presented during a talk at [PyCon Uno](http://www.pycon.it/).
