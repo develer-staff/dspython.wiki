@@ -8,7 +8,7 @@ Also see [[Project History]] for a summary of the changes before the project wen
 
 ## Installation
 
- 1. Download [dspyenv.zip](http://www.develer.com/~lmancini/dspython/dspyenv.zip): this archive contains the complete environment required to run Python programs on the Nintendo DS;
+ 1. Download [dspyenv.zip](https://www.dropbox.com/s/qzkdg1abpnpr52h/dspyenv.zip?dl=0): this archive contains the complete environment required to run Python programs on the Nintendo DS;
  2. Unpack `dspyenv.zip`, and copy the contents of the resulting `dspyenv` directory to the root of your homebrew storage; ensure that both `NDSPython.nds` and the `python/` directory are at the root of your homebrew storage;
  3. Start your Nintendo DS and run `NDSPython.nds`: the file `main.py` located in the `python/` directory will be automatically launched.
 
@@ -24,7 +24,7 @@ While you wait for a tutorial, please check out these example scripts.  To execu
 
 ## Downloads
 
- * Slides used during the talk at !PyCon Uno 2007 (Italian only!) - [PyCon-DS.pdf](http://www.develer.com/~lmancini/dspython/PyCon-DS.pdf)
+ * Slides used during the talk at !PyCon Uno 2007 (Italian only!) - [PyCon-DS.pdf](https://www.dropbox.com/s/ucskncu5pal05zt/PyCon-DS.pdf?dl=0)
  * Sources: checkout then build, following the [README](https://github.com/develersrl/dspython)
 
 ## Contact
